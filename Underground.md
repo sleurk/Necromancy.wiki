@@ -30,11 +30,11 @@ Silver and one of each gem can be made into necrotic magic weapons. (Some of the
 
 ![](https://i.imgur.com/3L06HkD.png)
 
-* (Necrotic magic) Ring of Lust: creates rings at some distance away from you that move towards you
+* [TH] (Necrotic magic) Ring of Lust: creates rings at some distance away from you that move towards you
 
 ![](https://i.imgur.com/9qdkWXM.png)
 
-* (Necrotic magic) Ring of Perdition: click and hold to create a controllable ring that hits enemies a few times
+* [TH] (Necrotic magic) Ring of Perdition: click and hold to create a controllable ring that hits enemies a few times
 
 ### Herbs
 
@@ -42,4 +42,4 @@ Blinkroot, blinkroot seeds, and cobwebs can be made into a necrotic radiant weap
 
 ![](https://i.imgur.com/FCYh1U2.png)
 
-* (Necrotic radiant) Web-root wand: casts homing yellow magic
+* [TH] (Necrotic radiant) Web-root wand: casts homing yellow magic
