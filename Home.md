@@ -1,6 +1,6 @@
 # Welcome to the Necromancy wiki!
 
-This wiki is limited because it's kind of confusing, so it has limited information. It will tell you what items you can get (in order of progression), but if you need recipes, I recommend using some sort of in-game recipe browser.
+This wiki is limited, so it has limited information. It will tell you what items you can get (in order of progression), but if you need recipes, I recommend using some sort of in-game recipe browser.
 
 ## Info
 
