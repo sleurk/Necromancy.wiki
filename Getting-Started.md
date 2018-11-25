@@ -1,4 +1,4 @@
-# What do they do?
+# What are Necrotic Weapons?
 
 Necrotic weapons are split into several subcategories, such as necrotic melee weapons, or necrotic magic weapons. These are completely separate from their regular counterparts (melee weapons and magic weapons, respectively), so the tooltips for these weapons simply say "necrotic damage" to avoid confusion, although this can be changed in the config.
 
