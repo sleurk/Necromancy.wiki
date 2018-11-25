@@ -10,14 +10,14 @@ Unfortunately, he is quite picky about where he lives - he will only live in a r
 
 He will sell melee, ranged, magic, throwing, and necrotic weapons.
 
-If the gold house is underground, he will sell blood weapons.
+* If the gold house is underground, he will sell blood weapons.
 
-If the gold house is in the jungle (and if one mechanical boss is defeated), he will sell jungle/fungal weapons.
+* If the gold house is in the jungle (and if one mechanical boss is defeated), he will sell jungle/fungal weapons.
 
-If the gold house is in the snow (and if all mechanical bosses are defeated), he will sell ice weapons.
+* If the gold house is in the snow (and if all mechanical bosses are defeated), he will sell ice weapons.
 
-If the gold house is in the underworld (and if all mechanical bosses are defeated), he will sell fire weapons.
+* If the gold house is in the underworld (and if all mechanical bosses are defeated), he will sell fire weapons.
 
-If the gold house is in or near the dungeon (and if Plantera is defeated), he will sell goo weapons.
+* If the gold house is in or near the dungeon (and if Plantera is defeated), he will sell goo weapons.
 
-If the gold house is in or near the temple (and if Golem is defeated), he will sell electric weapons.
+* If the gold house is in or near the temple (and if Golem is defeated), he will sell electric weapons.
