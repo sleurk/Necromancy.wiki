@@ -1,6 +1,8 @@
 # Welcome to the Necromancy wiki!
 
-(I don't really know how this works so I'm making it up as I go along!)
+This wiki is limited because it's kind of confusing, so it has limited information. It will tell you what items you can get (in order of progression), but if you need recipes, I recommend using some sort of in-game recipe browser.
+
+## Info
 
 Note: this is a very early version of this mod. It is bound to be very unbalanced. You can help me fix it by sharing your thoughts on the discord: http://discord.gg/eBKT8NC 
 
