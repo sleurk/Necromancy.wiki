@@ -2,6 +2,8 @@
 
 This wiki has limited information. It will tell you what items you can get (in order of progression), but if you need recipes, I recommend using some sort of in-game recipe browser.
 
+If you see [TH], it means whatever it's next to only exists if the Thorium mod is also enabled.
+
 ## Info
 
 Note: this is a very early version of this mod. It is bound to be very unbalanced. You can help me fix it by sharing your thoughts on the discord: http://discord.gg/eBKT8NC 
