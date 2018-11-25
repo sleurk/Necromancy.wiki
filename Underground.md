@@ -2,7 +2,7 @@
 
 ### Minerals
 
-Silver and one of each gem can be made into necrotic magic weapons. (Some of these are pretty buggy right now)
+Silver/Tungsten and one of each gem can be made into necrotic magic weapons. (Some of these are pretty buggy right now)
 
 ![](https://i.imgur.com/fc1roi7.png)
 
