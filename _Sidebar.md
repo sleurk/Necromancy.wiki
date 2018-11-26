@@ -1,0 +1,46 @@
+![](https://i.imgur.com/OEe5JZu.png)
+
+Getting Started:
+* [Necrotic Weapons](https://github.com/sleurk/Necromancy/wiki/Necrotic-Weapons)
+* [Non-Necrotic Weapons](https://github.com/sleurk/Necromancy/wiki/Other-Weapons)
+
+Progression:
+* [Underground](https://github.com/sleurk/Necromancy/wiki/Underground)
+* [Blood Moon](https://github.com/sleurk/Necromancy/wiki/Blood-Moon)
+* [Misc. early pre-HM](https://github.com/sleurk/Necromancy/wiki/Misc.-Early-Pre-HM)
+* [Demonite/Crimtane](https://github.com/sleurk/Necromancy/wiki/Demonite-Crimtane)
+* [Desert](https://github.com/sleurk/Necromancy/wiki/Desert)
+* [TH] Aquatic Depths
+* Jungle
+* Dungeon
+* Misc. mid pre-HM
+* Blood Alchemy
+* Underworld
+* Misc. late pre-HM
+* Wall of Flesh
+* HM goblins/blood moon
+* HM corruption/crimson
+* HM hallow
+* [TH] HM-Depths
+* [TH] Early HM bosses
+* Post-pirates
+* 1 mechanical boss defeated
+* [TH] 1 mechanical boss defeated
+* Solar eclipse
+* All mechanical bosses defeated
+* [TH] Lich
+* HM-jungle
+* Plantera
+* [TH] Abyssion
+* HM-dungeon
+* Temple
+* Pumpkin moon
+* Martian invasion
+* Fishron
+* Luntatic
+* Lunar events
+* [TH] Ragnorök
+
+Miscellaneous:
+* Ritual Altars
+* Shopkeeper NPC
