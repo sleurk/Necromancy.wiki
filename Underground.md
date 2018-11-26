@@ -42,4 +42,4 @@ Blinkroot, blinkroot seeds, and cobwebs can be made into a necrotic radiant weap
 
 ![](https://i.imgur.com/FCYh1U2.png)
 
-* [TH] (Necrotic radiant) Web-root wand: casts homing yellow magic
+* [TH] (Necrotic radiant) Web-root wand: casts homing orange magic
