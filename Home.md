@@ -2,7 +2,7 @@
 
 This wiki has limited information. It will tell you what items you can get (in order of progression), but if you need recipes, I recommend using some sort of in-game recipe browser.
 
-If you see [TH], it means whatever it's next to only exists if the Thorium mod is also enabled.
+If you see [TH], it means whatever it's next to only exists if the Thorium mod is also enabled. This applies to any items that require a Thorium item in their recipe, or drop from a Thorium boss, as well as any necrotic radiant or necrotic symphonic weapons.
 
 ## Info
 
