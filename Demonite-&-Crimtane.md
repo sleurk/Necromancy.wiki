@@ -20,7 +20,7 @@ Parchment is made from leather, which is made from rotten flesh or vertebrae at 
 
 * [TH] (Necrotic radiant) Dark-weed Wand: casts homing purple magic
 
-### Crimtane and Parchment
+### Crimtane and Parchment @ Workbench
 
 Parchment is made from leather, which is made from rotten flesh or vertebrae at a workbench
 
@@ -28,13 +28,13 @@ Parchment is made from leather, which is made from rotten flesh or vertebrae at 
 
 * (Necrotic magic) Gore: rapidly fires short-range spikes, high knockback, material
 
-### Crimtane
+### Crimtane @ Anvil
 
 ![](https://i.imgur.com/CVnojCG.png)
 
 * (Necrotic melee) Butcher's Cleaver: swings like a small arkhalis
 
-### Crimtane, Deathweed, and Deathweed Seeds
+### Crimtane, Deathweed, and Deathweed Seeds @ Anvil
 
 ![](https://i.imgur.com/mcj63hp.png)
 
