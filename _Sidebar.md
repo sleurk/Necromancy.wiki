@@ -7,7 +7,7 @@ Getting Started:
 Progression:
 * [Underground](https://github.com/sleurk/Necromancy/wiki/Underground)
 * [Blood Moon](https://github.com/sleurk/Necromancy/wiki/Blood-Moon)
-* [Misc. Early Pre-HM](https://github.com/sleurk/Necromancy/wiki/Misc.-Early-Pre-HM)
+* [Misc. Early Pre-HM](https://github.com/sleurk/Necromancy/wiki/Miscellaneous-Early-Prehardmode)
 * [Demonite/Crimtane](https://github.com/sleurk/Necromancy/wiki/Demonite-&-Crimtane)
 * [Desert](https://github.com/sleurk/Necromancy/wiki/Desert)
 * [[TH] Aquatic Depths](https://github.com/sleurk/Necromancy/wiki/Aquatic-Depths)
