@@ -8,11 +8,11 @@ Progression:
 * [Underground](https://github.com/sleurk/Necromancy/wiki/Underground)
 * [Blood Moon](https://github.com/sleurk/Necromancy/wiki/Blood-Moon)
 * [Misc. early pre-HM](https://github.com/sleurk/Necromancy/wiki/Misc.-Early-Pre-HM)
-* [Demonite/Crimtane](https://github.com/sleurk/Necromancy/wiki/Demonite-Crimtane)
+* [Demonite/Crimtane](https://github.com/sleurk/Necromancy/wiki/Demonite-&-Crimtane)
 * [Desert](https://github.com/sleurk/Necromancy/wiki/Desert)
-* [TH] Aquatic Depths
-* Jungle
-* Dungeon
+* [[TH] Aquatic Depths](https://github.com/sleurk/Necromancy/wiki/Aquatic-Depths)
+* [Jungle](https://github.com/sleurk/Necromancy/wiki/Jungle)
+* [Dungeon](https://github.com/sleurk/Necromancy/wiki/Dungeon)
 * Misc. mid pre-HM
 * Blood Alchemy
 * Underworld
