@@ -1,6 +1,6 @@
 # Underground
 
-### Minerals
+### Silver and each gemstone @ Anvil
 
 Silver/Tungsten and one of each gem can be made into necrotic magic weapons. (Some of these are pretty buggy right now)
 
@@ -36,7 +36,7 @@ Silver/Tungsten and one of each gem can be made into necrotic magic weapons. (So
 
 * [TH] (Necrotic magic) Ring of Perdition: click and hold to create a controllable ring that hits enemies a few times
 
-### Herbs
+### Web, Blinkroot, and Blinkroot Seeds @ Anvil
 
 Blinkroot, blinkroot seeds, and cobwebs can be made into a necrotic radiant weapon.
 
