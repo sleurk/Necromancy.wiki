@@ -13,8 +13,7 @@ Progression:
 * [[TH] Aquatic Depths](https://github.com/sleurk/Necromancy/wiki/Aquatic-Depths)
 * [Jungle](https://github.com/sleurk/Necromancy/wiki/Jungle)
 * [Dungeon](https://github.com/sleurk/Necromancy/wiki/Dungeon)
-* Misc. mid pre-HM
-* Blood Alchemy
+* [Misc. Mid Pre-HM](https://github.com/sleurk/Necromancy/wiki/Miscellaneous-Mid-Prehardmode)
 * Underworld
 * Misc. late pre-HM
 * Wall of Flesh
