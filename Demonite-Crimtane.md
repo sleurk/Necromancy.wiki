@@ -6,7 +6,7 @@ Parchment is made from leather, which is made from rotten flesh or vertebrae at 
 
 ![](https://i.imgur.com/bb2CZ99.png)
 
-* (Necrotic magic) Rot: creates a raincloud that poisons enemies it hits
+* (Necrotic magic) Rot: creates a raincloud that poisons enemies it hits, material
 
 ### Demonite
 
@@ -26,7 +26,7 @@ Parchment is made from leather, which is made from rotten flesh or vertebrae at 
 
 ![](https://i.imgur.com/ADi1D8c.png)
 
-* (Necrotic magic) Gore: rapidly fires short-range spikes, high knockback
+* (Necrotic magic) Gore: rapidly fires short-range spikes, high knockback, material
 
 ### Crimtane
 
