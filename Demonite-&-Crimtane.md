@@ -1,6 +1,6 @@
 # Demonite/Crimtane
 
-### Demonite and Parchment
+### Demonite and Parchment @ Workbench
 
 Parchment is made from leather, which is made from rotten flesh or vertebrae at a workbench
 
@@ -8,13 +8,13 @@ Parchment is made from leather, which is made from rotten flesh or vertebrae at 
 
 * (Necrotic magic) Rot: creates a raincloud that poisons enemies it hits, material
 
-### Demonite
+### Demonite @ Anvil
 
 ![](https://i.imgur.com/rj7OAOW.png)
 
 * (Necrotic melee) Dark Dagger: swings like a small arkhalis
 
-### Demonite, Deathweed, and Deathweed Seeds
+### Demonite, Deathweed, and Deathweed Seeds @ Anvil
 
 ![](https://i.imgur.com/c4Lmfds.png)
 
