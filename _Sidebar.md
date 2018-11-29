@@ -15,7 +15,7 @@ Progression:
 * [Dungeon](https://github.com/sleurk/Necromancy/wiki/Dungeon)
 * [Misc. Mid Pre-HM](https://github.com/sleurk/Necromancy/wiki/Miscellaneous-Mid-Prehardmode)
 * [Underworld](https://github.com/sleurk/Necromancy/wiki/Underworld)
-* Misc. late pre-HM
+* [Misc. Late Pre-HM](https://github.com/sleurk/Necromancy/wiki/Miscellaneous-Late-Prehardmode)
 * Wall of Flesh
 * HM goblins/blood moon
 * HM corruption/crimson
