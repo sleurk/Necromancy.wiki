@@ -42,5 +42,5 @@ Progression:
 * [TH] Ragnorök
 
 Miscellaneous:
-* Ritual Altars
-* Shopkeeper NPC
+* [Ritual Altars](https://github.com/sleurk/Necromancy/wiki/Ritual-Altars)
+* [Shopkeeper NPC](https://github.com/sleurk/Necromancy/wiki/Shopkeeper-NPC)
