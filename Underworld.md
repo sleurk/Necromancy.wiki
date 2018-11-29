@@ -20,7 +20,7 @@
 
 ![](https://i.imgur.com/ntcfSIE.png)
 
-* (Necrotic magic) Hellfire: creates a short-range piercing arc of flames
+* (Necrotic magic) Hellfire: creates a short-range piercing arc of flames, material
 
 ### Ash, Fireblossom, and Fireblossom Seeds
 
