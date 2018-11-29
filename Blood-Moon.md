@@ -6,13 +6,13 @@ Blood essence drops from blood moon enemies, and is used with life crystals and 
 
 [TH] Blood essence can be crafted from Blood and vice versa.
 
-### Crafted: Blood Essence and Silk
+### Blood Essence and Silk @ Loom
 
 ![](https://i.imgur.com/reoFTXf.png)
 
 * Bloodcloth Armor: +20 max life, necrotic damage wounds enemies
 
-### Crafted: Blood Essence and Life Crystals
+### Blood Essence and Life Crystals @ Anvil
 
 ![](https://i.imgur.com/fFhJd2q.png)
 
@@ -26,7 +26,7 @@ Blood essence drops from blood moon enemies, and is used with life crystals and 
 
 * (Necrotic throwing) Life Crystal Shard: basic thrown weapon, limited pierce, gravity
 
-### Crafted: Blood Essence, Daybloom, and Daybloom Seeds
+### Blood Essence, Daybloom, and Daybloom Seeds @ Anvil
 
 ![](https://i.imgur.com/ISbLDUI.png)
 
