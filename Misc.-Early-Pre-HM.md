@@ -1,12 +1,12 @@
 # Misc. Early Pre-HM
 
-### Ice, Frostthorn, and Frostthorn seeds
+### Ice, Frostthorn, and Frostthorn seeds @ Anvil
 
 ![](https://i.imgur.com/FpezRbr.png)
 
 * [TH] (Necrotic radiant) Frost-thorn Wand: casts homing cyan energy
 
-### Meteorite Bars
+### Meteorite Bars @ Anvil
 
 ![](https://i.imgur.com/KoQtCww.png)
 
