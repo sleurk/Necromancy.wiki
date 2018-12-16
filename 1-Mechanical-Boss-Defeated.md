@@ -1,0 +1,35 @@
+# 1 Mechanical Boss Defeated
+
+### Hallowed Bars @ Mythril Anvil
+
+![](https://i.imgur.com/SJD4dYr.png)
+
+* (Armor) Hallowed Skull: goes with regular hallowed armor set; +150 max life, immune to most damaging debuffs
+
+![](https://i.imgur.com/wEISwU4.png)
+
+* (Necrotic melee) Dreambreaker: flail that bounces off of enemies
+
+### Hallowed Bars and Spell Tome @ Bookcase
+
+![](https://i.imgur.com/hWLYwDb.png)
+
+* (Necrotic magic) Hallowed Tome: rains holy light from above, high damage against vampires, material
+
+### Soul of Fright, Unicorn Horns, and Soul of Night @ Myhtril Anvil
+
+![](https://i.imgur.com/kamaryo.png)
+
+* (Necrotic throwing) Splitdagger: throws a dagger that splits into 7 smaller daggers after a small duration
+
+### Hallowed Bars and Soul of Sight @ Myhtril Anvil
+
+![](https://i.imgur.com/a8RQBCX.png)
+
+* (Necrotic ranged) Burst Bow: shoots a truly excessive amount of arrows in a large spread
+
+### Hallowed Bars and Soul of Might @ Myhtril Anvil
+
+![](https://i.imgur.com/fh73L1J.png)
+
+* [TH] (Necrotic symphonic) Death Metal: left click swings like large arkhalis, right click creates a projectile at the mouse to pull enemies in, empowers allies with attack speed bonuses
