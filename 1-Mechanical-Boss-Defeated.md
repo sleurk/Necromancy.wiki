@@ -34,6 +34,12 @@
 
 * [TH] (Necrotic symphonic) Death Metal: left click swings like large arkhalis, right click creates a projectile at the mouse to pull enemies in, empowers allies with attack speed bonuses
 
+### Solar Eclipse - Drops from Vampires
+
+![](https://i.imgur.com/aqMCBEp.png)
+
+* (Accessory) Vampire Locket: death prevention; when taking fatal damage, you instead heal for all damage you would take for one second
+
 ### Bought from Shopkeeper NPC while in Jungle
 
 See [Shopkeeper NPC](https://github.com/sleurk/Necromancy/wiki/Shopkeeper-NPC) for more information.
