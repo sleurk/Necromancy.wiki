@@ -19,7 +19,7 @@ Progression:
 * [Wall of Flesh](https://github.com/sleurk/Necromancy/wiki/Wall-of-Flesh)
 * [HM Goblins/Blood Moon](https://github.com/sleurk/Necromancy/wiki/HM-Goblins-and-HM-Blood-Moon)
 * [HM Corruption/Crimson](https://github.com/sleurk/Necromancy/wiki/HM-Corruption-and-Crimson)
-* HM hallow
+* [Hallow](https://github.com/sleurk/Necromancy/wiki/Hallow)
 * [TH] HM-Depths
 * [TH] Early HM bosses
 * Post-pirates
