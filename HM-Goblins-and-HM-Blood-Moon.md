@@ -10,7 +10,7 @@ Shadow Blood drops from all goblin enemies in hardmode.
 
 ### Shadow Blood, Crystal Shard, and Bottled Water @ Blood Alchemy Station
 
-![](blob:https://imgur.com/943d2dd9-33de-4bde-a691-a2fbd88a52c6)
+![](https://i.imgur.com/ngXbe8b.png)
 
 * Destabilization Potion: adds a chance to dodge attacks by teleporting in a random direction
 
