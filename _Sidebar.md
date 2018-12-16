@@ -25,7 +25,6 @@ Progression:
 * [Post-Pirates](https://github.com/sleurk/Necromancy/wiki/Post-Pirates)
 * [1 mechanical boss defeated](https://github.com/sleurk/Necromancy/wiki/1-Mechanical-Boss-Defeated)
 * [[TH] Strange Plating/Life Powered Energy Cells](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-Strange-Plating-and-Life-Powered-Energy-Cells)
-* Solar eclipse
 * All mechanical bosses defeated
 * [TH] Lich
 * HM-jungle
