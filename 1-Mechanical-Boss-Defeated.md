@@ -33,3 +33,13 @@
 ![](https://i.imgur.com/fh73L1J.png)
 
 * [TH] (Necrotic symphonic) Death Metal: left click swings like large arkhalis, right click creates a projectile at the mouse to pull enemies in, empowers allies with attack speed bonuses
+
+### Bought from Shopkeeper NPC while in Jungle
+
+See [Shopkeeper NPC](https://github.com/sleurk/Necromancy/wiki/Shopkeeper-NPC) for more information.
+
+See [Non-Necrotic Weapons](https://github.com/sleurk/Necromancy/wiki/Other-Weapons) for weapons sold by the shopkeeper outside the necromancer class.
+
+![](https://i.imgur.com/Rebao00.png)
+
+* (Necrotic ranged) Gaia's Gatling Gun: shoots with increasing fire rate and accuracy over time
