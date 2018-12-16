@@ -1,6 +1,6 @@
 # HM Corruption/Crimson
 
-### Cursed Bar
+### Cursed Bars @ Mythril Anvil
 
 Cursed bar is crafted from demonite bar, cursed flame, and soul of night.
 
@@ -19,3 +19,23 @@ Cursed bar is crafted from demonite bar, cursed flame, and soul of night.
 ![](https://i.imgur.com/oiI1SwJ.png)
 
 * (Necrotic magic) Cursed Drum: shoots a ring of cursed fireballs that bounce
+
+### Ichor Bars @ Mythril Anvil
+
+Ichor bar is crafted from crimtane bar, ichor, and soul of night.
+
+![](https://i.imgur.com/3KLSfW5.png)
+
+* (Armor) Ichor Armor: +100 max life, dealing necrotic damage gives significant defense for 3 seconds
+
+![](https://i.imgur.com/yjbwF7g.png)
+
+* (Necrotic melee) Ichor Blade: leaves a ghost projectile when swung that slowly follows the mouse
+
+![](https://i.imgur.com/6Kk4pVs.png)
+
+* (Necrotic ranged) Ichor Shotgun: shoots a small spread of bullets
+
+![](https://i.imgur.com/isSojYt.png)
+
+* (Necrotic magic) Ichor Crystal: channels a short-range beam
