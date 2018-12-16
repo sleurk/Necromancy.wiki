@@ -18,7 +18,7 @@ Progression:
 * [Misc. Late Pre-HM](https://github.com/sleurk/Necromancy/wiki/Miscellaneous-Late-Prehardmode)
 * [Wall of Flesh](https://github.com/sleurk/Necromancy/wiki/Wall-of-Flesh)
 * [HM Goblins/Blood Moon](https://github.com/sleurk/Necromancy/wiki/HM-Goblins-and-HM-Blood-Moon)
-* HM corruption/crimson
+* [HM Corruption/Crimson](https://github.com/sleurk/Necromancy/wiki/HM-Corruption-and-Crimson)
 * HM hallow
 * [TH] HM-Depths
 * [TH] Early HM bosses
