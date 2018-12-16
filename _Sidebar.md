@@ -21,8 +21,8 @@ Progression:
 * [HM Corruption/Crimson](https://github.com/sleurk/Necromancy/wiki/HM-Corruption-and-Crimson)
 * [Hallow](https://github.com/sleurk/Necromancy/wiki/Hallow)
 * [[TH] HM-Depths](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-HM-Depths)
-* [TH] Early HM bosses
-* Post-pirates
+* [[TH] Early HM bosses](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-Early-HM-Bosses)
+* [Post-Pirates](https://github.com/sleurk/Necromancy/wiki/Post-Pirates)
 * 1 mechanical boss defeated
 * [TH] 1 mechanical boss defeated
 * Solar eclipse
