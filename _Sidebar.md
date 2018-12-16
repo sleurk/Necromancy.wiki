@@ -20,7 +20,7 @@ Progression:
 * [HM Goblins/Blood Moon](https://github.com/sleurk/Necromancy/wiki/HM-Goblins-and-HM-Blood-Moon)
 * [HM Corruption/Crimson](https://github.com/sleurk/Necromancy/wiki/HM-Corruption-and-Crimson)
 * [Hallow](https://github.com/sleurk/Necromancy/wiki/Hallow)
-* [TH] HM-Depths
+* [[TH] HM-Depths](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-HM-Depths)
 * [TH] Early HM bosses
 * Post-pirates
 * 1 mechanical boss defeated
