@@ -23,8 +23,8 @@ Progression:
 * [[TH] HM-Depths](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-HM-Depths)
 * [[TH] Early HM bosses](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-Early-HM-Bosses)
 * [Post-Pirates](https://github.com/sleurk/Necromancy/wiki/Post-Pirates)
-* 1 mechanical boss defeated
-* [TH] 1 mechanical boss defeated
+* [1 mechanical boss defeated](https://github.com/sleurk/Necromancy/wiki/1-Mechanical-Boss-Defeated)
+* [[TH] Strange Plating/Life Powered Energy Cells](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-Strange-Plating-and-Life-Powered-Energy-Cells)
 * Solar eclipse
 * All mechanical bosses defeated
 * [TH] Lich
