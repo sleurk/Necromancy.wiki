@@ -26,5 +26,5 @@
 
 ![](https://i.imgur.com/me3jWqr.png)
 
-* [TH] (Necrotic symphonic) Konga's Bongos: deals damage to all nearby enemies; attacks with seven beats at a time, the seventh beat does increased damage and stuns enemies
+* [TH] (Necrotic symphonic) Konga's Bongos: deals damage to all nearby enemies; attacks with seven beats at a time, the seventh beat does increased damage and stuns enemies; empowers allies with life regeneration bonuses
 
