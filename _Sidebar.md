@@ -28,7 +28,7 @@ Progression:
 * [All mechanical bosses defeated](https://github.com/sleurk/Necromancy/wiki/All-Mechanical-Bosses-Defeated)
 * [[TH] Lich](https://github.com/sleurk/Necromancy/wiki/Lich)
 * [HM-Jungle](https://github.com/sleurk/Necromancy/wiki/HM-Jungle)
-* Plantera
+* [Plantera](https://github.com/sleurk/Necromancy/wiki/Plantera)
 * [TH] Abyssion
 * HM-dungeon
 * Temple
