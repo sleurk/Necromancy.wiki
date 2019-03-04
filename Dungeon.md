@@ -43,3 +43,7 @@ Beating Heart is produced from a Health Catalyst.
 ![](https://i.imgur.com/SRbuvXw.png)
 
 * (Necrotic magic) Undeath: shoots out a vilethorn-like spine that turns towards your mouse, material
+
+### Bones @ Blood Alchemy Station
+
+* Bone Chalk: tier 1 chalk for rituals (see [Ritual Altars](https://github.com/sleurk/Necromancy/wiki/Ritual-Altars)) 
