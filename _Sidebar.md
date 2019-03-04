@@ -36,7 +36,8 @@ Progression:
 * [Martian Invasion](https://github.com/sleurk/Necromancy/wiki/Martian-Invasion)
 * [Fishron](https://github.com/sleurk/Necromancy/wiki/Fishron)
 * [Luntatic Cultist](https://github.com/sleurk/Necromancy/wiki/Lunatic-Cultist)
-* Lunar events
+* [Lunar Events](https://github.com/sleurk/Necromancy/wiki/Lunar-Events)
+* Moon Lord
 * [TH] Ragnorök
 
 Miscellaneous:
