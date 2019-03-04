@@ -31,7 +31,7 @@ Progression:
 * [Plantera](https://github.com/sleurk/Necromancy/wiki/Plantera)
 * [[TH] Abyssion](https://github.com/sleurk/Necromancy/wiki/Abyssion)
 * [HM-Dungeon](https://github.com/sleurk/Necromancy/wiki/HM-Dungeon)
-* Temple
+* [Temple](https://github.com/sleurk/Necromancy/wiki/Temple)
 * Pumpkin moon
 * Martian invasion
 * Fishron
