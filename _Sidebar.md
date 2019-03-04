@@ -21,19 +21,19 @@ Progression:
 * [HM Corruption/Crimson](https://github.com/sleurk/Necromancy/wiki/HM-Corruption-and-Crimson)
 * [Hallow](https://github.com/sleurk/Necromancy/wiki/Hallow)
 * [[TH] HM-Depths](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-HM-Depths)
-* [[TH] Early HM bosses](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-Early-HM-Bosses)
+* [[TH] Early HM Bosses](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-Early-HM-Bosses)
 * [Post-Pirates](https://github.com/sleurk/Necromancy/wiki/Post-Pirates)
-* [1 mechanical boss defeated](https://github.com/sleurk/Necromancy/wiki/1-Mechanical-Boss-Defeated)
+* [1 Mechanical Boss Defeated](https://github.com/sleurk/Necromancy/wiki/1-Mechanical-Boss-Defeated)
 * [[TH] Strange Plating/Life Powered Energy Cells](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-Strange-Plating-and-Life-Powered-Energy-Cells)
-* [All mechanical bosses defeated](https://github.com/sleurk/Necromancy/wiki/All-Mechanical-Bosses-Defeated)
+* [All Mechanical Bosses Defeated](https://github.com/sleurk/Necromancy/wiki/All-Mechanical-Bosses-Defeated)
 * [[TH] Lich](https://github.com/sleurk/Necromancy/wiki/Lich)
 * [HM-Jungle](https://github.com/sleurk/Necromancy/wiki/HM-Jungle)
 * [Plantera](https://github.com/sleurk/Necromancy/wiki/Plantera)
 * [[TH] Abyssion](https://github.com/sleurk/Necromancy/wiki/Abyssion)
 * [HM-Dungeon](https://github.com/sleurk/Necromancy/wiki/HM-Dungeon)
 * [Temple](https://github.com/sleurk/Necromancy/wiki/Temple)
-* Pumpkin moon
-* Martian invasion
+* [Pumpkin Moon](https://github.com/sleurk/Necromancy/wiki/Pumpkin-Moon)
+* Martian Invasion
 * Fishron
 * Luntatic
 * Lunar events
