@@ -27,7 +27,7 @@ Progression:
 * [[TH] Strange Plating/Life Powered Energy Cells](https://github.com/sleurk/Necromancy/wiki/%5BTH%5D-Strange-Plating-and-Life-Powered-Energy-Cells)
 * [All mechanical bosses defeated](https://github.com/sleurk/Necromancy/wiki/All-Mechanical-Bosses-Defeated)
 * [[TH] Lich](https://github.com/sleurk/Necromancy/wiki/Lich)
-* HM-jungle
+* [HM-Jungle](https://github.com/sleurk/Necromancy/wiki/HM-Jungle)
 * Plantera
 * [TH] Abyssion
 * HM-dungeon
