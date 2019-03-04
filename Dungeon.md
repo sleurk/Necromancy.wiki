@@ -46,4 +46,6 @@ Beating Heart is produced from a Health Catalyst.
 
 ### Bones @ Blood Alchemy Station
 
+![](https://i.imgur.com/v8pSMzn.png)
+
 * Bone Chalk: tier 1 chalk for rituals (see [Ritual Altars](https://github.com/sleurk/Necromancy/wiki/Ritual-Altars)) 
