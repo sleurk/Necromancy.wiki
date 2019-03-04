@@ -38,7 +38,7 @@ Progression:
 * [Luntatic Cultist](https://github.com/sleurk/Necromancy/wiki/Lunatic-Cultist)
 * [Lunar Events](https://github.com/sleurk/Necromancy/wiki/Lunar-Events)
 * [Moon Lord](https://github.com/sleurk/Necromancy/wiki/Moon-Lord)
-* [TH] Ragnorök
+* [[TH] Ragnorök](https://github.com/sleurk/Necromancy/wiki/Ragnor%C3%B6k)
 
 Miscellaneous:
 * [Ritual Altars](https://github.com/sleurk/Necromancy/wiki/Ritual-Altars)
