@@ -6,6 +6,10 @@
 
 * Greater Health Catalyst: hold click to drain up to 800 life; draining 800 life creates a Living Heart.
 
+![](blob:https://imgur.com/2fc968fe-fd4c-460a-bf3b-ba2601684746)
+
+* Living Heart: material
+
 ### Chlorophyte Bars and Living Heart @ Myhtril Anvil
 
 ![](https://i.imgur.com/KdEt2gf.png)
