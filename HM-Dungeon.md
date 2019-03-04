@@ -28,6 +28,12 @@
 
 * [TH] (Necrotic symphonic) Seeping Song: shoots a fast-moving, high-gravity projectile that bounces off of walls and enemies; empowers allies with damage-based life steal bonuses
 
+### Avenger Emblem, Sanguine Contract, Parchment, and Ectoplasm @ Tinkerer's Workbench
+
+![](https://i.imgur.com/snxiGyU.png)
+
+* (Accessory) Eldritch Scroll: 10% increased necrotic damage, 50% increased life steal, faster blood purification
+
 ### Ectoplasm @ Blood Alchemy Station
 
 ![](https://i.imgur.com/zAIlRkT.png)
