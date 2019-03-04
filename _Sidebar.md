@@ -33,7 +33,7 @@ Progression:
 * [HM-Dungeon](https://github.com/sleurk/Necromancy/wiki/HM-Dungeon)
 * [Temple](https://github.com/sleurk/Necromancy/wiki/Temple)
 * [Pumpkin Moon](https://github.com/sleurk/Necromancy/wiki/Pumpkin-Moon)
-* Martian Invasion
+* [Martian Invasion](https://github.com/sleurk/Necromancy/wiki/Martian-Invasion)
 * Fishron
 * Luntatic
 * Lunar events
