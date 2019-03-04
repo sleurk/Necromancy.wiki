@@ -46,10 +46,6 @@ See [Shopkeeper NPC](https://github.com/sleurk/Necromancy/wiki/Shopkeeper-NPC) f
 
 See [Non-Necrotic Weapons](https://github.com/sleurk/Necromancy/wiki/Other-Weapons) for weapons sold by the shopkeeper outside the necromancer class.
 
-![](https://i.imgur.com/cw9JsS1.png)
-
-* [TH] (Necrotic radiant) Goo Rod: create up to 3 goo rainclouds; hit enemies take increased damage
-
 ![](https://i.imgur.com/Rebao00.png)
 
 * (Necrotic ranged) Gaia's Gatling Gun: shoots with increasing fire rate and accuracy over time
