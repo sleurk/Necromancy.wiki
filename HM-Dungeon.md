@@ -6,7 +6,7 @@
 
 * Orb of Harmony: click and hold to use, constantly uses life; the targeted player has greatly increased regeneration
 
-![](https://i.imgur.com/lKd3OIi.png)
+![](https://i.imgur.com/GxAdCYQ.png)
 
 * Orb of Discord: click and hold to use, constantly uses life; the targeted enemy takes 25% more damage
 
