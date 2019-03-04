@@ -6,7 +6,7 @@
 
 * Brimstone: material
 
-# Hellstone Bars @ Anvil
+### Hellstone Bars @ Anvil
 
 ![](https://i.imgur.com/uyWDQvJ.png)
 
