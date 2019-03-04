@@ -10,7 +10,7 @@
 
 ![](https://i.imgur.com/lkfEuIN.png)
 
-* [TH] (Armor) Necrodancer's Armor: Golden Lute necrotic empowerment charges twice as quickly
+* [TH] (Armor) Necrodancer's Armor: +150 max life, Golden Lute necrotic empowerment charges twice as quickly
 
 ### Bought from Shopkeeper NPC while wearing full Necrodancer's Armor
 
