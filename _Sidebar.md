@@ -37,7 +37,7 @@ Progression:
 * [Fishron](https://github.com/sleurk/Necromancy/wiki/Fishron)
 * [Luntatic Cultist](https://github.com/sleurk/Necromancy/wiki/Lunatic-Cultist)
 * [Lunar Events](https://github.com/sleurk/Necromancy/wiki/Lunar-Events)
-* Moon Lord
+* [Moon Lord](https://github.com/sleurk/Necromancy/wiki/Moon-Lord)
 * [TH] Ragnorök
 
 Miscellaneous:
