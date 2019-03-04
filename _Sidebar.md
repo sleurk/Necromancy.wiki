@@ -35,7 +35,7 @@ Progression:
 * [Pumpkin Moon](https://github.com/sleurk/Necromancy/wiki/Pumpkin-Moon)
 * [Martian Invasion](https://github.com/sleurk/Necromancy/wiki/Martian-Invasion)
 * [Fishron](https://github.com/sleurk/Necromancy/wiki/Fishron)
-* Luntatic
+* [Luntatic Cultist](https://github.com/sleurk/Necromancy/wiki/Lunatic-Cultist)
 * Lunar events
 * [TH] Ragnorök
 
