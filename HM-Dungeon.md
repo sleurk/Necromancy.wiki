@@ -34,6 +34,16 @@
 
 * (Accessory) Eldritch Scroll: 10% increased necrotic damage, 50% increased life steal, faster blood purification
 
+### Bought from Shopkeeper NPC while near Dungeon
+
+See [Shopkeeper NPC](https://github.com/sleurk/Necromancy/wiki/Shopkeeper-NPC) for more information.
+
+See [Non-Necrotic Weapons](https://github.com/sleurk/Necromancy/wiki/Other-Weapons) for weapons sold by the shopkeeper outside the necromancer class.
+
+![](https://i.imgur.com/cw9JsS1.png)
+
+* [TH] (Necrotic radiant) Goo Rod: create up to 3 goo rainclouds; hit enemies take increased damage
+
 ### Ectoplasm @ Blood Alchemy Station
 
 ![](https://i.imgur.com/zAIlRkT.png)
