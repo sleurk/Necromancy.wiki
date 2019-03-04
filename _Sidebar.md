@@ -29,7 +29,7 @@ Progression:
 * [[TH] Lich](https://github.com/sleurk/Necromancy/wiki/Lich)
 * [HM-Jungle](https://github.com/sleurk/Necromancy/wiki/HM-Jungle)
 * [Plantera](https://github.com/sleurk/Necromancy/wiki/Plantera)
-* [TH] Abyssion
+* [[TH] Abyssion](https://github.com/sleurk/Necromancy/wiki/Abyssion)
 * HM-dungeon
 * Temple
 * Pumpkin moon
