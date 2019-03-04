@@ -15,3 +15,13 @@
 ![](https://i.imgur.com/WCnEre3.png)
 
 * (Necrotic throwing) Beetle Fang: throws as fast as you can click (more or less), hit enemies are inflicted with venom
+
+### Bought from Shopkeeper NPC while near Temple
+
+See [Shopkeeper NPC](https://github.com/sleurk/Necromancy/wiki/Shopkeeper-NPC) for more information.
+
+See [Non-Necrotic Weapons](https://github.com/sleurk/Necromancy/wiki/Other-Weapons) for weapons sold by the shopkeeper outside the necromancer class.
+
+![](https://i.imgur.com/GXxMrzo.png)
+
+* [TH] (Necrotic radiant) Lightning Shock: rapidly fires bolts of lightning that pierce through enemies
