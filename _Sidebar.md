@@ -30,7 +30,7 @@ Progression:
 * [HM-Jungle](https://github.com/sleurk/Necromancy/wiki/HM-Jungle)
 * [Plantera](https://github.com/sleurk/Necromancy/wiki/Plantera)
 * [[TH] Abyssion](https://github.com/sleurk/Necromancy/wiki/Abyssion)
-* HM-dungeon
+* [HM-dungeon](https://github.com/sleurk/Necromancy/wiki/HM-Dungeon)
 * Temple
 * Pumpkin moon
 * Martian invasion
